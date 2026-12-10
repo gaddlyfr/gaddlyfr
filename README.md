@@ -2,7 +2,6 @@
   <tr>
     <td width="56%" valign="middle">
       <h1>Gaddly</h1>
-      <p>Tworzę aplikacje desktopowe na Windows i macOS. Najczęściej pracuję w C# i Swift.</p>
       <p><a href="https://gaddlyfr.github.io/"><strong>Zobacz i pobierz aplikacje →</strong></a></p>
     </td>
     <td width="44%" valign="middle"><img src="https://gaddlyfr.github.io/img/hero.jpg" width="320" alt="Zorza z animowanej tapety Lumen"></td>
